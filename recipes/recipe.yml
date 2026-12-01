@@ -45,6 +45,8 @@ modules:
         - qt6-qtwayland
         - python3-gobject
         - zsh
+        - gnome-keyring      # dropped from the F45 base image
+        - gnome-keyring-pam  # unlocks it at GDM login
 
         # Desktop Applications
         - thunderbird
@@ -54,7 +56,6 @@ modules:
         - vim
         - gnome-system-monitor
         - keepassxc
-        - https://proton.me/download/bridge/protonmail-bridge-3.27.1-1.x86_64.rpm
 
         # Desktop Utilities
         - wlogout
