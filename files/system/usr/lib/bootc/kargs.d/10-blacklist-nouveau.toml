@@ -1,0 +1,3 @@
+# nouveau oopses on the GeForce MX150 (GP108) in gp102_acr_wpr_patch,
+# hanging udev in the initrd (~60s per boot) and sometimes soft-locking a CPU.
+kargs = ["rd.driver.blacklist=nouveau", "modprobe.blacklist=nouveau"]
