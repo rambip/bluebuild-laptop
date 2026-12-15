@@ -63,6 +63,7 @@ modules:
         - SwayNotificationCenter
         - waybar
         - waypaper
+        - swaybg             # wallpaper backend (waypaper, aw-screen)
         - hyprshot
         - wf-recorder
         - swappy
